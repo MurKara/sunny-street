@@ -1,7 +1,8 @@
 # Sunny Street
 
 A small VR world for the Meta Quest 3S browser: build and paint a house at a craft table, go inside,
-furnish the room, and hear English words for the things you touch.
+furnish room and garden, ride a bike down the street, and hear English words for the things you touch.
+Played sitting on a chair.
 
 Open https://murkara.github.io/sunny-street/ in the headset's Browser. There is nothing to install.
 
